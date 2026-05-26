@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"c:\\\\xampp\\\\htdocs\\\\homedecor\" -ErrorAction SilentlyContinue; if \\(-not \\(Test-Path \"c:\\\\xampp\\\\htdocs\\\\homedecor\"\\)\\) { Write-Host \"Directory does not exist\" })",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\xampp\\\\htdocs\\\\homedecor\\\\client\\\\context\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\xampp\\\\htdocs\\\\homedecor\\\\client\\\\pages\\\\account\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\xampp\\\\htdocs\\\\homedecor\\\\client\\\\pages\\\\shop\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\xampp\\\\htdocs\\\\homedecor\\\\client\\\\pages\\\\sessions\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\xampp\\\\htdocs\\\\homedecor\\\\client\\\\pages\\\\events\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\xampp\\\\htdocs\\\\homedecor\\\\client\\\\pages\\\\admin\")",
+      "Bash(npm install *)"
+    ]
+  }
+}
